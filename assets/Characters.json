@@ -1,0 +1,46 @@
+{
+  "items": [
+  {
+    "name": "Sans",
+    "specie": "Skeleton",
+    "location": "Snowdin",
+    "description": "Un esqueleto bromista y relajado que protege a su hermano Papyrus.",
+    "gif": "https://media.tenor.com/wjpwB5zggAMAAAAj/sans.gif",
+    "id": "1"
+  },
+  {
+    "name": "Papyrus",
+    "specie": "Skeleton",
+    "location": "Snowdin",
+    "description": "Un esqueleto entusiasta que sueña con unirse a la Guardia Real.",
+    "gif": "https://media1.tenor.com/m/QhXkoLzIXHgAAAAd/cool-pose-confident.gif",
+    "id": "2"
+  },
+  {
+    "name": "Toriel",
+    "specie": "Goat Monster",
+    "location": "Ruins",
+    "description": "Una criatura maternal que cuida de los humanos en las Ruinas.",
+    "gif": "https://media.tenor.com/tf1zrtDc02UAAAAj/napping-sleeping.gif",
+    "id": "3"
+  },
+  {
+    "name": "Undyne",
+    "specie": "Fish Monster",
+    "location": "Waterfall",
+    "description": "La feroz líder de la Guardia Real, valiente y determinada.",
+    "gif": "https://media.tenor.com/ONdTsggEJooAAAAj/pet-pet-pat-pat.gif",
+    "id": "4"
+  },
+  {
+    "name": "Flowey",
+    "specie": "Flower Monster",
+    "location": "Ruins",
+    "description": "Una flor parlante con intenciones siniestras y manipuladoras.",
+    "gif": "https://media.tenor.com/QVytPvhOBosAAAAj/wiggle-swaying.gif",
+    "id": "5"
+  }
+]
+}
+
+
